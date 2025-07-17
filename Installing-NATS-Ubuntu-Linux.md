@@ -56,12 +56,20 @@ karena konfigurasi sistemd disetting mengarah ke /usr/sbin/nats-server, maka cop
 jalankan perintah:
 $sudo cp ~/go/bin/nats-server /usr/sbin/nats-server
 
+# Setup User dan folder untuk menyimpan data jetstream
+```
+$sudo groupadd nats
+$sudo useradd -g nats -s /bin/false -d /var/lib/nats -M nats
+$sudo mkdir -p /var/lib/nats
+$sudo chown -R nats:nats /var/lib/nats
+```
+
 # Buat file nats-server.conf
 
 kemudian buat file config di /etc/nats-server/nats-server.conf, kemudian masukkan contoh config seperti dibawah ini
 ```
 jetstream {
-   store_dir=nats
+   store_dir=/var/lib/nats
 }
 ```
 
