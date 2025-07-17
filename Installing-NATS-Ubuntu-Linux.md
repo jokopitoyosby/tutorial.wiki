@@ -84,6 +84,15 @@ authorization: {
 #        {user: b, password: a}
 #    ]
 #}
+
+#password juga bisa diganti dengan bcrypt
+#anda harus buat bcrypt password
+#install nats cli
+#go install github.com/nats-io/natscli/nats@latest
+
+#jalankan perintah dibawah ini
+#nats server password
+
 ```
 
 # Jalakan SystemD service
