@@ -69,8 +69,11 @@ $sudo chown -R nats:nats /var/lib/nats
 kemudian buat file config di /etc/nats-server/nats-server.conf, kemudian masukkan contoh config seperti dibawah ini
 ```
 jetstream {
-   store_dir=/var/lib/nats
+    store_dir = "/var/lib/nats"
+    max_memory = 1G
+    max_storage = 10G
 }
+
 #contoh single user
 authorization: {
     user: joko,
