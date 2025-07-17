@@ -86,13 +86,14 @@ authorization: {
 #}
 
 #password juga bisa diganti dengan bcrypt
-#anda harus buat bcrypt password
+#anda harus buat bcrypt password dengan nats cli
 #install nats cli
 #go install github.com/nats-io/natscli/nats@latest
 
 #jalankan perintah dibawah ini
 #nats server password
 
+#atau anda bisa generate bcrypt password melalui online seperti pada alamat ini https://bcrypt-generator.com/
 ```
 
 # Jalakan SystemD service
