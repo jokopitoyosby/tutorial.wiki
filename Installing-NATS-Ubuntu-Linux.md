@@ -71,6 +71,19 @@ kemudian buat file config di /etc/nats-server/nats-server.conf, kemudian masukka
 jetstream {
    store_dir=/var/lib/nats
 }
+#contoh single user
+authorization: {
+    user: joko,
+    password: rahasia
+}
+
+#contoh multiple user
+#authorization: {
+#    users: [
+#        {user: a, password: b},
+#        {user: b, password: a}
+#    ]
+#}
 ```
 
 # Jalakan SystemD service
