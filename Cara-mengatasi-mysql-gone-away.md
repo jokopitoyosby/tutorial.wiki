@@ -27,4 +27,5 @@ Level recovery:
 5 - Tidak melihat undo logs
 6 - Tidak redo log recovery
 
+sudo systemctl restart mysql
 ``
